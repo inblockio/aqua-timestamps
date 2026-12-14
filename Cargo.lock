@@ -662,7 +662,7 @@ checksum = "7f202df86484c868dbad7eaa557ef785d5c66295e41b460ef922eca0723b842c"
 [[package]]
 name = "aqua-auth"
 version = "0.9.0"
-source = "git+https://github.com/inblockio/aqua-auth?tag=v0.9.0#99ceea885fdffff30b227ca13b7e010bed8373f1"
+source = "git+https://github.com/inblockio/aqua-auth?tag=v0.9.1#a5c4205b2242ddf157c4c47cadb15cf38da9e508"
 dependencies = [
  "async-trait",
  "bs58",
@@ -686,8 +686,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-evm-provider"
-version = "9.2.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.2.0#91ecba5632bc51dc68724d908c61d10da19365ae"
+version = "9.4.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.4.0#6ec19421890569677f2e1129a733b30e1611927d"
 dependencies = [
  "aqua-rs-sdk",
  "async-trait",
@@ -708,8 +708,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-qualified-pki"
-version = "9.2.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.2.0#91ecba5632bc51dc68724d908c61d10da19365ae"
+version = "9.4.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.4.0#6ec19421890569677f2e1129a733b30e1611927d"
 dependencies = [
  "aqua-rs-sdk",
  "const-oid 0.9.6",
@@ -725,8 +725,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-rs-sdk"
-version = "9.2.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.2.0#91ecba5632bc51dc68724d908c61d10da19365ae"
+version = "9.4.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.4.0#6ec19421890569677f2e1129a733b30e1611927d"
 dependencies = [
  "async-trait",
  "base64 0.21.7",
@@ -888,8 +888,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-tsa-provider"
-version = "9.2.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.2.0#91ecba5632bc51dc68724d908c61d10da19365ae"
+version = "9.4.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.4.0#6ec19421890569677f2e1129a733b30e1611927d"
 dependencies = [
  "aqua-qualified-pki",
  "aqua-rs-sdk",
@@ -2035,7 +2035,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ccc2776f0c61eca1ca32528f85548abd1a4be8fb53d1b21c013e4f18da1e7090"
 dependencies = [
  "data-encoding",
- "syn 2.0.117",
+ "syn 1.0.109",
 ]
 
 [[package]]
