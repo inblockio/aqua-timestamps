@@ -686,8 +686,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-evm-provider"
-version = "9.6.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.6.0#8809f935768e3b9cc3afe5c057e3cd96e4d7e075"
+version = "9.12.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.12.0#1e9fe255ace35c3f957923e9ccda1efc9f816490"
 dependencies = [
  "aqua-rs-sdk",
  "async-trait",
@@ -708,8 +708,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-qualified-pki"
-version = "9.6.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.6.0#8809f935768e3b9cc3afe5c057e3cd96e4d7e075"
+version = "9.12.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.12.0#1e9fe255ace35c3f957923e9ccda1efc9f816490"
 dependencies = [
  "aqua-rs-sdk",
  "const-oid 0.9.6",
@@ -725,8 +725,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-rs-sdk"
-version = "9.6.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.6.0#8809f935768e3b9cc3afe5c057e3cd96e4d7e075"
+version = "9.12.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.12.0#1e9fe255ace35c3f957923e9ccda1efc9f816490"
 dependencies = [
  "async-trait",
  "base64 0.21.7",
@@ -890,8 +890,8 @@ dependencies = [
 
 [[package]]
 name = "aqua-tsa-provider"
-version = "9.6.0"
-source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.6.0#8809f935768e3b9cc3afe5c057e3cd96e4d7e075"
+version = "9.12.0"
+source = "git+https://github.com/inblockio/aqua-rs-sdk?tag=v9.12.0#1e9fe255ace35c3f957923e9ccda1efc9f816490"
 dependencies = [
  "aqua-qualified-pki",
  "aqua-rs-sdk",
@@ -2037,7 +2037,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ccc2776f0c61eca1ca32528f85548abd1a4be8fb53d1b21c013e4f18da1e7090"
 dependencies = [
  "data-encoding",
- "syn 1.0.109",
+ "syn 2.0.117",
 ]
 
 [[package]]
